@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    body{
+        width: 100%;
+        height: 100vh;
+        place-items: center;
+        place-content: center;
+    }
+    .box{
+        width: 250px;
+        height: 300px;
+        border: 2px solid black;
+    }
+    .box-big{
+        place-content: center;
+        place-items: center;
+    }
+</style>
+<body>
+    <div class="box-big mix-auto container">
+        <h1>Sl Nh Tv Hy May Sart</h1>
+        <div class="box">
+            <img src="https://i.pinimg.com/originals/30/07/10/300710e346455752d446aba30bda6511.gif" style="width: 250px; height: 300px;"
+             alt="">
+        </div>
+        <div class="w-50 d-flex justify-content-center mt-4 gap-4">
+            <button onclick="Random()" id="btn-no" class="btn btn-danger px-4">No</button>
+           <a href="./yes.html"> <button class="btn btn-primary px-4">Yes</button> </a>
+        </div>
+        
+
+    </div>
+</body>
+<script src="./radom.js"></script>
+</html>
